@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CageCombat | MMA Dashboard</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="site-header" id="top">
+
+  <nav class="navbar">
+
+    <a class="brand" href="#top">
+      <span class="brand-mark">CC</span>
+      <span>CageCombat</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+  <li><a href="index.html">Dashboard</a></li>
+  <li><a href="index.html#rankings">Rankings</a></li>
+  <li><a href="index.html#fighters">Fighter</a></li>
+  <li><a href="index.html#divisions">Divisions</a></li>
+  <li><a href="about.html">Über das Projekt</a></li>
+  <li><a href="sustainability.html">Nachhaltigkeit</a></li>
+</ul>
+
+  </nav>
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <p class="eyebrow">Professional MMA Data Platform</p>
+
+      <h1>
+        CageCombat bringt MMA-Daten in ein modernes Dashboard.
+      </h1>
+
+      <p class="hero-text">
+        Suche Fighter, checke Rankings, öffne Divisionen und
+        vergleiche Statistiken direkt über die Octagon API.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn primary" href="#fighters">Fighter suchen</a>
+        <a class="btn secondary" href="#rankings">Rankings ansehen</a>
+      </div>
+
+    </div>
+
+    <div class="hero-card glass">
+
+      <span class="live-dot"></span>
+
+      <p>API Status</p>
+
+      <h2 id="apiStatus">Verbinde...</h2>
+
+      <small>api.octagon-api.com</small>
+
+    </div>
+
+  </section>
+
+</header>
+
+<main>
+
+  <section class="section stats-section" id="dashboard">
+
+    <div class="section-heading">
+      <p class="eyebrow">Dashboard</p>
+      <h2>Live Übersicht</h2>
+    </div>
+
+    <div class="stats-grid">
+
+      <article class="stat-card">
+        <span id="fightersCount">0</span>
+        <p>Fighter</p>
+      </article>
+
+      <article class="stat-card">
+        <span id="rankingsCount">0</span>
+        <p>Ranking-Kategorien</p>
+      </article>
+
+      <article class="stat-card">
+        <span id="activeCount">0</span>
+        <p>Aktive Fighter</p>
+      </article>
+
+      <article class="stat-card">
+        <span id="divisionCount">0</span>
+        <p>Divisionen</p>
+      </article>
+
+    </div>
+
+  </section>
+
+  <section class="section" id="rankings">
+
+    <div class="section-heading split">
+
+      <div>
+        <p class="eyebrow">Rankings</p>
+        <h2>Champion & Top Fighter</h2>
+      </div>
+
+      <button class="btn small" id="reloadBtn">
+        Daten neu laden
+      </button>
+
+    </div>
+
+    <div class="cards-grid" id="rankingsGrid"></div>
+
+  </section>
+
+  <section class="section fighter-section" id="fighters">
+
+    <div class="section-heading split">
+
+      <div>
+        <p class="eyebrow">Fighter Database</p>
+        <h2>Fighter suchen</h2>
+      </div>
+
+      <div class="search-box">
+        <input
+          id="fighterSearch"
+          type="search"
+          placeholder="z.B. Jon Jones, Islam, Pereira..."
+        >
+      </div>
+
+    </div>
+
+    <div class="fighter-layout">
+
+      <div class="fighter-list" id="fighterList"></div>
+
+      <aside class="fighter-detail glass" id="fighterDetail">
+        <p class="muted">
+          Wähle einen Fighter aus der Liste aus.
+        </p>
+      </aside>
+
+    </div>
+
+  </section>
+
+  <section class="section" id="divisions">
+
+    <div class="section-heading">
+      <p class="eyebrow">Divisions</p>
+      <h2>Division Details</h2>
+    </div>
+
+    <div class="division-tools">
+
+      <select id="divisionSelect">
+        <option value="">
+          Division auswählen...
+        </option>
+      </select>
+
+      <button
+        class="btn primary small"
+        id="loadDivisionBtn">
+        Division laden
+      </button>
+
+    </div>
+
+    <div
+      class="division-result"
+      id="divisionResult">
+    </div>
+
+  </section>
+
+  <!-- Nachhaltigkeit -->
+
+  <section class="section" id="sustainability">
+
+    <div class="section-heading">
+      <p class="eyebrow">Nachhaltigkeit</p>
+      <h2>Green Combat</h2>
+    </div>
+
+    <div class="division-result">
+
+      <h3>Digitale MMA Daten</h3>
+
+      <p>
+        CageCombat nutzt die Octagon API, um Fighter,
+        Rankings und Divisionen digital abzurufen.
+      </p>
+
+      <br>
+
+      <p>
+        Dadurch müssen keine Papierlisten oder
+        Ausdrucke verwendet werden.
+      </p>
+
+      <br>
+
+      <p>
+        Geschätzte eingesparte Papierseiten:
+        <strong id="paperSaved">0</strong>
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="section api-section" id="api">
+
+    <div class="section-heading">
+      <p class="eyebrow">API</p>
+      <h2>Verwendete Ressourcen</h2>
+    </div>
+
+    <div class="api-grid">
+
+      <article>
+        <h3>/rankings</h3>
+        <p>Alle Rankings und Champions.</p>
+      </article>
+
+      <article>
+        <h3>/fighters</h3>
+        <p>Alle Fighter als Objekt.</p>
+      </article>
+
+      <article>
+        <h3>/fighter</h3>
+        <p>Ein einzelner Fighter.</p>
+      </article>
+
+      <article>
+        <h3>/division</h3>
+        <p>Eine konkrete Division.</p>
+      </article>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>CAGE COMBAT - AMER ALIBEGOVIC 4AAIF.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

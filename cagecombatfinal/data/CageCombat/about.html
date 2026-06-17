@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Über CageCombat</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+
+<header class="site-header">
+
+
+<nav class="navbar">
+
+    <a class="brand" href="index.html">
+        <span class="brand-mark">CC</span>
+        <span>CageCombat</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="index.html#rankings">Rankings</a></li>
+        <li><a href="index.html#fighters">Fighter</a></li>
+        <li><a href="index.html#divisions">Divisions</a></li>
+        <li><a href="about.html">Über das Projekt</a></li>
+        <li><a href="sustainability.html">Nachhaltigkeit</a></li>
+    </ul>
+
+</nav>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <p class="eyebrow">Projektinformation</p>
+
+        <h1>Über CageCombat</h1>
+
+        <p class="hero-text">
+            CageCombat ist eine moderne MMA-Webanwendung,
+            die Daten direkt von der Octagon API abruft.
+            Die Anwendung ermöglicht das Suchen von Kämpfern,
+            das Anzeigen von Rankings sowie Informationen zu
+            verschiedenen Gewichtsklassen und Divisionen.
+        </p>
+
+    </div>
+
+    <div class="hero-card glass">
+
+        <span class="live-dot"></span>
+
+        <p>Projektstatus</p>
+
+        <h2>Aktiv</h2>
+
+        <small>WMC Projekt 2026</small>
+
+    </div>
+
+</section>
+
+</header>
+
+<main>
+
+
+<section class="section">
+
+    <div class="section-heading">
+        <p class="eyebrow">Projektziel</p>
+        <h2>Was macht CageCombat?</h2>
+    </div>
+
+    <div class="division-result">
+
+        <p>
+            Das Ziel von CageCombat ist die übersichtliche
+            Darstellung von MMA-Daten über eine moderne
+            und responsive Webanwendung.
+        </p>
+
+        <br>
+
+        <p>
+            Die Daten werden direkt von der Octagon API
+            geladen und aktuell gehalten.
+        </p>
+
+        <br>
+
+        <p>
+            Benutzer können Rankings ansehen,
+            Kämpfer suchen und Informationen
+            zu Divisionen abrufen.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <div class="section-heading">
+        <p class="eyebrow">Technologien</p>
+        <h2>Verwendete Technologien</h2>
+    </div>
+
+    <div class="stats-grid">
+
+        <article class="stat-card">
+            <span>HTML</span>
+            <p>Struktur der Website</p>
+        </article>
+
+        <article class="stat-card">
+            <span>CSS</span>
+            <p>Modernes Responsive Design</p>
+        </article>
+
+        <article class="stat-card">
+            <span>JS</span>
+            <p>API Kommunikation</p>
+        </article>
+
+        <article class="stat-card">
+            <span>API</span>
+            <p>Octagon MMA Daten</p>
+        </article>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <div class="section-heading">
+        <p class="eyebrow">API</p>
+        <h2>Verwendete Endpunkte</h2>
+    </div>
+
+    <div class="api-grid">
+
+        <article>
+            <h3>/fighters</h3>
+            <p>Lädt alle Fighter der Datenbank.</p>
+        </article>
+
+        <article>
+            <h3>/rankings</h3>
+            <p>Lädt aktuelle Rankings.</p>
+        </article>
+
+        <article>
+            <h3>/division</h3>
+            <p>Lädt Informationen zu Divisionen.</p>
+        </article>
+
+        <article>
+            <h3>fetch()</h3>
+            <p>Kommunikation mit der API.</p>
+        </article>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <div class="section-heading">
+        <p class="eyebrow">Local Storage</p>
+        <h2>Zuletzt angesehener Fighter</h2>
+    </div>
+
+    <div class="division-result">
+
+        <p>
+            Der zuletzt ausgewählte Fighter wird im Browser gespeichert
+            und hier automatisch angezeigt.
+        </p>
+
+        <br>
+
+        <h3 id="lastFighter">
+            Kein Fighter ausgewählt
+        </h3>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <div class="section-heading">
+        <p class="eyebrow">Projektteam</p>
+        <h2>Entwickler</h2>
+    </div>
+
+    <div class="division-result">
+
+        <h3>Amer Alibegovic</h3>
+
+        <p>Klasse: 4AAIF</p>
+
+        <br>
+
+        <p>Projekt: CageCombat MMA Dashboard</p>
+
+        <br>
+
+        <p>Fach: WMC</p>
+
+    </div>
+
+</section>
+
+
+</main>
+
+<footer class="footer">
+    <p>CAGE COMBAT - AMER ALIBEGOVIC 4AAIF</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
